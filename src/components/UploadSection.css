@@ -1,0 +1,59 @@
+.upload-section {
+  background: var(--color-panel-light);
+  border: 2px solid var(--color-wood-dark);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: inset 0 0 15px rgba(0,0,0,0.5), 0 5px 15px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.upload-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 0.5rem;
+}
+
+.upload-header h2 {
+  font-family: var(--font-label);
+  text-transform: uppercase;
+  color: var(--color-brass);
+  letter-spacing: 1px;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.upload-dropzone {
+  border: 2px dashed var(--color-brass-dark);
+  border-radius: 4px;
+  background: rgba(0,0,0,0.3);
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  color: var(--color-text-retro);
+  text-align: center;
+  padding: 1rem;
+}
+
+.upload-dropzone:hover {
+  background: rgba(212, 175, 55, 0.1); /* transparent brass */
+  border-color: var(--color-brass);
+}
+
+.upload-dropzone p {
+  margin-top: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.icon-gold {
+  color: var(--color-brass);
+}
